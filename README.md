@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 9 | 0 | 0 | 0 |
-| last60d | 2026-10-13 | 0 | 1 | 12 | 0 | 4 | 2 |
-| 90d | 2026-09-13 | 0 | 2 | 17 | 0 | 6 | 3 |
-| last180d | 2026-06-15 | 0 | 10 | 26 | 1 | 15 | 15 |
-| 360d | 2025-12-17 | 0 | 17 | 48 | 7 | 33 | 20 |
-| last720d | 2024-12-22 | 2 | 38 | 64 | 31 | 49 | 56 |
+| 30d | 2026-11-13 | 0 | 0 | 9 | 0 | 0 | 0 |
+| last60d | 2026-10-14 | 0 | 1 | 12 | 0 | 4 | 0 |
+| 90d | 2026-09-14 | 0 | 2 | 17 | 0 | 6 | 3 |
+| last180d | 2026-06-16 | 0 | 10 | 26 | 1 | 15 | 15 |
+| 360d | 2025-12-18 | 0 | 17 | 47 | 7 | 33 | 20 |
+| last720d | 2024-12-23 | 2 | 38 | 64 | 31 | 49 | 54 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for jira-cli lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:48:31Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:06:45Z._

@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,113 · **Forks**: 441 · **Open issues**: 297 · **Contributors**: 67
+- **Stars**: 6,116 · **Forks**: 442 · **Open issues**: 297 · **Contributors**: 67
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 388 · **Open PRs**: 72 · **Closed issues**: 181 · **Open issues**: 116 · **Commits**: 488
+- **Releases**: 18 · **Merged PRs**: 388 · **Open PRs**: 71 · **Closed issues**: 181 · **Open issues**: 116 · **Commits**: 488
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 6 | 9 | 0 | 0 | 6 |
-| last60d | 2026-10-18 | 0 | 6 | 12 | 0 | 4 | 6 |
-| 90d | 2026-09-18 | 0 | 8 | 16 | 0 | 6 | 9 |
-| last180d | 2026-06-20 | 0 | 16 | 26 | 1 | 15 | 21 |
-| 360d | 2025-12-22 | 0 | 23 | 45 | 7 | 33 | 26 |
-| last720d | 2024-12-27 | 2 | 44 | 64 | 31 | 49 | 60 |
+| 30d | 2026-11-18 | 0 | 6 | 8 | 0 | 0 | 6 |
+| last60d | 2026-10-19 | 0 | 6 | 12 | 0 | 4 | 6 |
+| 90d | 2026-09-19 | 0 | 8 | 16 | 0 | 6 | 9 |
+| last180d | 2026-06-21 | 0 | 16 | 26 | 1 | 15 | 21 |
+| 360d | 2025-12-23 | 0 | 23 | 44 | 7 | 33 | 26 |
+| last720d | 2024-12-28 | 2 | 44 | 63 | 31 | 49 | 60 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for jira-cli lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T09:33:08Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:10:51Z._

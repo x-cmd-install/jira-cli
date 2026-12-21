@@ -14,11 +14,11 @@ x install jira-cli
 
 ## Code insight
 
-Total: **20,708** lines of code across **172** files in the top 5 languages.
+Total: **20,895** lines of code across **172** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 18,921 | 725 | 3,364 | 146 |
+| Go | 19,108 | 739 | 3,408 | 146 |
 | Json | 1,687 | 0 | 0 | 23 |
 | Yaml | 50 | 0 | 3 | 1 |
 | Makefile | 35 | 14 | 15 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.7.0` (2025-08-31)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-20
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 6,119 · **Forks**: 443 · **Open issues**: 297 · **Contributors**: 70
+- **Stars**: 6,118 · **Forks**: 444 · **Open issues**: 297 · **Contributors**: 75
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 393 · **Open PRs**: 67 · **Closed issues**: 187 · **Open issues**: 110 · **Commits**: 493
+- **Releases**: 18 · **Merged PRs**: 398 · **Open PRs**: 61 · **Closed issues**: 188 · **Open issues**: 109 · **Commits**: 498
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 9 | 7 | 0 | 0 | 11 |
-| last60d | 2026-10-21 | 0 | 10 | 10 | 1 | 3 | 11 |
-| 90d | 2026-09-21 | 0 | 12 | 13 | 1 | 3 | 13 |
-| last180d | 2026-06-23 | 0 | 21 | 22 | 5 | 9 | 26 |
-| 360d | 2025-12-25 | 0 | 28 | 40 | 13 | 27 | 30 |
-| last720d | 2024-12-30 | 2 | 49 | 59 | 36 | 43 | 65 |
+| 30d | 2026-11-21 | 0 | 12 | 6 | 0 | 0 | 16 |
+| last60d | 2026-10-22 | 0 | 13 | 9 | 1 | 1 | 16 |
+| 90d | 2026-09-22 | 0 | 14 | 12 | 1 | 3 | 18 |
+| last180d | 2026-06-24 | 0 | 24 | 19 | 5 | 9 | 31 |
+| 360d | 2025-12-26 | 0 | 33 | 34 | 13 | 27 | 35 |
+| last720d | 2024-12-31 | 2 | 53 | 53 | 36 | 43 | 70 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for jira-cli lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:37:46Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:18:44Z._
